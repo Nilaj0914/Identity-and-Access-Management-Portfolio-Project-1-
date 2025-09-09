@@ -1,6 +1,6 @@
 # StartupCo AWS Security Audit
 
-Note: This is fictional case study for educational and portfolio purposes
+Note: This is a fictional case study for educational and portfolio purposes
 
 
 
