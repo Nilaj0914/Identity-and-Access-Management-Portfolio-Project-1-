@@ -1,4 +1,4 @@
-# StartupCo IAM Permission Configuration
+# StartupCo IAM Security Audit
 
 Note: This is fictional case study for educational and portfolio purposes
 
