@@ -1,4 +1,4 @@
-# StartupCo IAM Security Audit
+# StartupCo AWS Security Audit
 
 Note: This is fictional case study for educational and portfolio purposes
 
